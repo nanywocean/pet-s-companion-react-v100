@@ -1,0 +1,204 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "nome": "Juliana Mendes",
+      "email": "juliana@example.com",
+      "password": "$2a$10$aqx4./G7mHliJ61DvPIOp.bmvjm7Sf7yWOuQm2hWEAXyd1KLWZY6G"
+    },
+    {
+      "id": 2,
+      "nome": "Ana Costa",
+      "email": "ana@example.com",
+      "password": "$2a$10$7JN5tO8llpjLxsW2FfT.mePXYps0deR2R8wHYYMf3lpU.ATOcNy3y"
+    }
+  ],
+  "categorias": [
+    {
+      "id": 1,
+      "nome": "Ração",
+      "identificador": "racao",
+      "imagem": null
+    },
+    {
+      "id": 2,
+      "nome": "Biscoitos e Petiscos",
+      "identificador": "biscoitos-petiscos",
+      "imagem": null
+    },
+    {
+      "id": 3,
+      "nome": "Gatos",
+      "identificador": "gatos",
+      "imagem": null
+    },
+    {
+      "id": 4,
+      "nome": "Cães",
+      "identificador": "caes",
+      "imagem": null
+    },
+    {
+      "id": 5,
+      "nome": "Aves",
+      "identificador": "aves",
+      "imagem": null
+    },
+    {
+      "id": 6,
+      "nome": "Peixes",
+      "identificador": "peixes",
+      "imagem": null
+    },
+    {
+      "id": 7,
+      "nome": "Brinquedos",
+      "identificador": "brinquedos",
+      "imagem": null
+    },
+    {
+      "id": 8,
+      "nome": "Acessórios",
+      "identificador": "acessorios",
+      "imagem": null
+    }
+  ],
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Combo Divertido: Conto Tranquilo & Brilho",
+      "descricaoCurta": "Brinquedos resistentes para diversão todos os dias.",
+      "descricaoLonga": "Combo especial com brinquedos interativos para estimular a diversão e o entretenimento dos animais. Ideal para momentos de brincadeira.",
+      "precoOriginal": 79.9,
+      "preco": 64.9,
+      "avaliacao": 2,
+      "ativo": true,
+      "imagem": "/images/products/combodivertido.png",
+      "categoriaIds": [
+        4,
+        7
+      ]
+    },
+    {
+      "id": 2,
+      "nome": "Ração Premium Natural",
+      "descricaoCurta": "Alimentação completa com ingredientes selecionados.",
+      "descricaoLonga": "Ração premium desenvolvida para oferecer uma alimentação equilibrada, com ingredientes selecionados e nutrientes essenciais para cães.",
+      "precoOriginal": 119.9,
+      "preco": 99.9,
+      "avaliacao": 5,
+      "ativo": true,
+      "imagem": "/images/products/racao.png",
+      "categoriaIds": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": 3,
+      "nome": "Cama Ortopédica Pet",
+      "descricaoCurta": "Conforto e maciez para o descanso do seu melhor amigo.",
+      "descricaoLonga": "Cama com revestimento macio e estrutura confortável, desenvolvida para proporcionar momentos de descanso e aconchego aos animais.",
+      "precoOriginal": 189.9,
+      "preco": 159.9,
+      "avaliacao": 3,
+      "ativo": true,
+      "imagem": "/images/products/cama.jpeg",
+      "categoriaIds": [
+        4,
+        8
+      ]
+    },
+    {
+      "id": 4,
+      "nome": "Petiscos Biscoito Sabor Carne",
+      "descricaoCurta": "Biscoitos sabor carne para agradar seu cachorro.",
+      "descricaoLonga": "Petiscos crocantes sabor carne, ideais para recompensar seu pet durante brincadeiras e momentos especiais.",
+      "precoOriginal": 24.9,
+      "preco": 19.9,
+      "avaliacao": 5,
+      "ativo": true,
+      "imagem": "/images/products/biscoitos.png",
+      "categoriaIds": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": 5,
+      "nome": "Kit Shampoo e Condicionador",
+      "descricaoCurta": "Limpeza e cuidado para os pelos do seu pet.",
+      "descricaoLonga": "Kit de higiene composto por shampoo e condicionador para auxiliar na limpeza e cuidado da pelagem dos animais.",
+      "precoOriginal": 69.9,
+      "preco": 54.9,
+      "avaliacao": 2.5,
+      "ativo": true,
+      "imagem": "/images/products/shampoo.png",
+      "categoriaIds": [
+        4,
+        8
+      ]
+    },
+    {
+      "id": 6,
+      "nome": "Escova Automática Pet's Companion",
+      "descricaoCurta": "Remove os pelos soltos com sistema de autolimpeza.",
+      "descricaoLonga": "Escova ergonômica com mecanismo de autolimpeza que facilita a remoção dos pelos acumulados durante a escovação.",
+      "precoOriginal": 89.9,
+      "preco": 74.9,
+      "avaliacao": 4,
+      "ativo": true,
+      "imagem": "/images/products/escova.jpeg",
+      "categoriaIds": [
+        3,
+        4,
+        8
+      ]
+    },
+    {
+      "id": 7,
+      "nome": "Aquário Moderno com LED",
+      "descricaoCurta": "Design moderno com iluminação para peixes.",
+      "descricaoLonga": "Aquário decorativo com iluminação LED, estrutura moderna e espaço adequado para montar um ambiente aquático.",
+      "precoOriginal": 299.9,
+      "preco": 259.9,
+      "avaliacao": 5,
+      "ativo": true,
+      "imagem": "/images/products/aquario.jpeg",
+      "categoriaIds": [
+        6,
+        8
+      ]
+    },
+    {
+      "id": 8,
+      "nome": "Gaiola Premium para Aves",
+      "descricaoCurta": "Espaço confortável e seguro para pássaros.",
+      "descricaoLonga": "Gaiola com design funcional, estrutura resistente e espaço para alimentação e descanso das aves.",
+      "precoOriginal": 219.9,
+      "preco": 189.9,
+      "avaliacao": 5,
+      "ativo": true,
+      "imagem": "/images/products/gaiola.jpeg",
+      "categoriaIds": [
+        5,
+        8
+      ]
+    },
+    {
+      "id": 9,
+      "nome": "Comedouro de Cerâmica com Suporte de Madeira",
+      "descricaoCurta": "Comedouro elevado, elegante e fácil de limpar.",
+      "descricaoLonga": "Comedouro de cerâmica com suporte de madeira que mantém a tigela elevada e estável, ajudando na postura durante a alimentação. Design moderno que combina com qualquer ambiente e superfície lisa, fácil de higienizar.",
+      "precoOriginal": 129.9,
+      "preco": 99.9,
+      "avaliacao": 5,
+      "ativo": true,
+      "imagem": "/images/products/pote.jpeg",
+      "categoriaIds": [
+        1,
+        3
+      ]
+    }
+  ]
+}

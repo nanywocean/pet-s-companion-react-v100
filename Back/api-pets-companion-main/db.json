@@ -73,27 +73,13 @@
       "preco": 64.9,
       "avaliacao": 2,
       "ativo": true,
-      "imagem": "/images/products/combodivertido.png",
+      "imagem": "/images/products/brinquedos.jpg",
       "categoriaIds": [
         4,
         7
       ]
     },
-    {
-      "id": 2,
-      "nome": "Ração Premium Natural",
-      "descricaoCurta": "Alimentação completa com ingredientes selecionados.",
-      "descricaoLonga": "Ração premium desenvolvida para oferecer uma alimentação equilibrada, com ingredientes selecionados e nutrientes essenciais para cães.",
-      "precoOriginal": 119.9,
-      "preco": 99.9,
-      "avaliacao": 5,
-      "ativo": true,
-      "imagem": "/images/products/racao.png",
-      "categoriaIds": [
-        1,
-        4
-      ]
-    },
+
     {
       "id": 3,
       "nome": "Cama Ortopédica Pet",
@@ -103,7 +89,7 @@
       "preco": 159.9,
       "avaliacao": 3,
       "ativo": true,
-      "imagem": "/images/products/cama.jpeg",
+      "imagem": "/images/products/Cama.png",
       "categoriaIds": [
         4,
         8
@@ -118,72 +104,12 @@
       "preco": 19.9,
       "avaliacao": 5,
       "ativo": true,
-      "imagem": "/images/products/biscoitos.png",
+      "imagem": "/images/products/biscoito.png",
       "categoriaIds": [
         2,
         4
       ]
-    },
-    {
-      "id": 5,
-      "nome": "Kit Shampoo e Condicionador",
-      "descricaoCurta": "Limpeza e cuidado para os pelos do seu pet.",
-      "descricaoLonga": "Kit de higiene composto por shampoo e condicionador para auxiliar na limpeza e cuidado da pelagem dos animais.",
-      "precoOriginal": 69.9,
-      "preco": 54.9,
-      "avaliacao": 2.5,
-      "ativo": true,
-      "imagem": "/images/products/shampoo.png",
-      "categoriaIds": [
-        4,
-        8
-      ]
-    },
-    {
-      "id": 6,
-      "nome": "Escova Automática Pet's Companion",
-      "descricaoCurta": "Remove os pelos soltos com sistema de autolimpeza.",
-      "descricaoLonga": "Escova ergonômica com mecanismo de autolimpeza que facilita a remoção dos pelos acumulados durante a escovação.",
-      "precoOriginal": 89.9,
-      "preco": 74.9,
-      "avaliacao": 4,
-      "ativo": true,
-      "imagem": "/images/products/escova.jpeg",
-      "categoriaIds": [
-        3,
-        4,
-        8
-      ]
-    },
-    {
-      "id": 7,
-      "nome": "Aquário Moderno com LED",
-      "descricaoCurta": "Design moderno com iluminação para peixes.",
-      "descricaoLonga": "Aquário decorativo com iluminação LED, estrutura moderna e espaço adequado para montar um ambiente aquático.",
-      "precoOriginal": 299.9,
-      "preco": 259.9,
-      "avaliacao": 5,
-      "ativo": true,
-      "imagem": "/images/products/aquario.jpeg",
-      "categoriaIds": [
-        6,
-        8
-      ]
-    },
-    {
-      "id": 8,
-      "nome": "Gaiola Premium para Aves",
-      "descricaoCurta": "Espaço confortável e seguro para pássaros.",
-      "descricaoLonga": "Gaiola com design funcional, estrutura resistente e espaço para alimentação e descanso das aves.",
-      "precoOriginal": 219.9,
-      "preco": 189.9,
-      "avaliacao": 5,
-      "ativo": true,
-      "imagem": "/images/products/gaiola.jpeg",
-      "categoriaIds": [
-        5,
-        8
-      ]
+
     },
     {
       "id": 9,
@@ -194,10 +120,87 @@
       "preco": 99.9,
       "avaliacao": 5,
       "ativo": true,
-      "imagem": "/images/products/pote.jpeg",
+      "imagem": "/images/products/pote.jpg",
       "categoriaIds": [
         1,
         3
+      ]
+    },
+    {
+      "id": 10,
+      "nome": "Marmita Natural Orgânica - Cães Pequenos",
+      "descricaoCurta": "Refeição artesanal congelada para cães de pequeno porte.",
+      "descricaoLonga": "Marmita natural preparada artesanalmente com ingredientes selecionados, legumes frescos e proteínas de qualidade. Porção desenvolvida para cães de pequeno porte. Produto congelado, pronto para descongelar e servir conforme orientação de conservação.",
+      "precoOriginal": 29.9,
+      "preco": 24.9,
+      "avaliacao": 5,
+      "ativo": true,
+      "imagem": "/images/products/Marmitinha.png",
+      "categoriaIds": [
+        1,
+        4
+      ]
+    },
+
+    {
+      "id": 21,
+      "nome": "Moletom Pet Personalizado",
+      "descricaoCurta": "Roupa artesanal confortável para os dias frios.",
+      "descricaoLonga": "Moletom confeccionado artesanalmente com tecido confortável e acabamento delicado. Disponível em diferentes tamanhos, cores e modelos para cães de pequeno e médio porte.",
+      "precoOriginal": 89.9,
+      "preco": 69.9,
+      "avaliacao": 5,
+      "ativo": true,
+      "imagem": "/images/products/Moletom.png",
+      "categoriaIds": [
+        4,
+        8
+      ]
+    },
+    {
+      "id": 22,
+      "nome": "Vestidinho Artesanal Pet",
+      "descricaoCurta": "Vestidinho delicado feito à mão.",
+      "descricaoLonga": "Peça confeccionada artesanalmente com tecidos leves, estampas delicadas e acabamento confortável. Disponível em diferentes tamanhos.",
+      "precoOriginal": 79.9,
+      "preco": 59.9,
+      "avaliacao": 5,
+      "ativo": true,
+      "imagem": "/images/products/Vestido.png",
+      "categoriaIds": [
+        4,
+        8
+      ]
+    },
+    {
+      "id": 23,
+      "nome": "Bandana Pet Feita à Mão",
+      "descricaoCurta": "Acessório artesanal para deixar seu pet estiloso.",
+      "descricaoLonga": "Bandana produzida artesanalmente com tecidos estampados e acabamento confortável. Possui diferentes cores e tamanhos para combinar com o estilo do seu animal.",
+      "precoOriginal": 34.9,
+      "preco": 24.9,
+      "avaliacao": 5,
+      "ativo": true,
+      "imagem": "/images/products/Bandana.png",
+      "categoriaIds": [
+        4,
+        8
+      ]
+    },
+
+    {
+      "id": 25,
+      "nome": "Tapete Higiênico Lavável Artesanal",
+      "descricaoCurta": "Alternativa reutilizável para a rotina do seu pet.",
+      "descricaoLonga": "Tapete confeccionado com camadas de tecido absorvente e acabamento reforçado. Reutilizável e lavável, oferecendo praticidade para o dia a dia.",
+      "precoOriginal": 69.9,
+      "preco": 54.9,
+      "avaliacao": 5,
+      "ativo": true,
+      "imagem": "/images/products/Tapete.png",
+      "categoriaIds": [
+        4,
+        8
       ]
     }
   ]
